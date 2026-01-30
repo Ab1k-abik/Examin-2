@@ -78,4 +78,28 @@
     .rew img{
         display: none;
     }
+    .one1{
+        background-color: #F1F5F8;
+        height: 88vh;
+    }
+    .lesen{
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 20px;
+        gap: 50px;
+        padding-top: 30px;
+    }
+    .one1 h1{
+       padding-left: 20px;
+       padding-top: 100px;
+    }
+    .one1 img{
+        width: 40%;
+    }
+    .two2{
+        margin-top: 100px;
+        margin-left: 20px;
+        padding: 10px;
+        width: 90px;
+    }
 }

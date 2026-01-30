@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+}
+h1,h2,h3,h4,h4,h5,h6,p,span,label{
+    font-family: sans-serif;
+}
+.i{
+    display: flex;
+    gap: 15px;
+}
+.num{
+    font-weight: bold;
+}
+.btn{
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: none;
+    color: #FFFFFF;
+    background: linear-gradient(160deg, #3BB96D, #279A59);
+}
+.button{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.start{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    width: 85%;
+}
+.start2{
+    margin-top: 30px;
+    margin-left: 100px;
+    display: flex;
+    gap: 55px;
+}
+.menu{
+    margin-top: 20px;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 10px;
+    margin-left: 100px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
